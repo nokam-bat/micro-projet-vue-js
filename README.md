@@ -2,7 +2,7 @@
 Un catalogue de chat qui sont disponibles à l'adoption pour une association de type "association alma".
 
 Objectif : Réunir sur un site le catalogue de tous les chats pour faciliter la vue global de tous les chats. 
-Avoir l'option en tant qu'utilisateur de filtrer selon des critères pour ne pas voir des chats que je n'arriverais pas à assumer et éviter de changer d'avis psk le chat est trop mignon et au final j'assume pas.
+Avoir l'option en tant qu'utilisateur de filtrer selon des critères.
 
 Fonctionnalités de base:
 * Avoir une vue global des chats
@@ -17,8 +17,8 @@ Fonctionnalités de base:
 - loin des routes ?
 - s'adopte à deux ?
 
-Hésitation : tags de filtrage de view et tags de component à mettre dans catcard?
-Une ViewCard de chat:
+
+Une fiche de chat:
 * Nom
 * photo
 * description : histoire du chat, son caractère, etc.
@@ -48,4 +48,4 @@ Fonctionnalités supplémentaires:
 
 # Installer dépendances que je pense avoir besoin
 Basé sur mon projet frontbrew
-* ``
+* `npm install vue-router pinia axios`

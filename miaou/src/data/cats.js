@@ -1,6 +1,6 @@
 /*
- * Fichier : 
- * Rôle    : 
+ * Fichier : /src/data/cats.js
+ * Rôle    : Données des chats avec ses tags
  */
 
 export const tagsCompatibilities = [
@@ -30,8 +30,8 @@ export const cats = [
     },
   {
     id: 3,
-    nom: 'Praline',
-    categorieAge: 'adulte',
+    name: 'Praline',
+    categoryAge: 'adulte',
     compatibilites: ['enfants', 'chiens', 'chats'],
     handicap: null,
     specialNeeds: null,
@@ -39,8 +39,8 @@ export const cats = [
   },
   {
     id: 4,
-    nom: 'Pixel',
-    categorieAge: 'chaton',
+    name: 'Pixel',
+    categoryAge: 'chaton',
     compatibilites: ['chats'],
     handicap: 'Sourd',
     specialNeeds: null,
@@ -48,8 +48,8 @@ export const cats = [
   },
   {
     id: 5,
-    nom: 'Suzie',
-    categorieAge: 'adulte',
+    name: 'Suzie',
+    categoryAge: 'adulte',
     compatibilites: ['enfants'],
     handicap: null,
     specialNeeds: null,
@@ -57,8 +57,8 @@ export const cats = [
   },
   {
     id: 6,
-    nom: 'Pistache',
-    categorieAge: 'chaton',
+    name: 'Pistache',
+    categoryAge: 'chaton',
     compatibilites: ['enfants', 'chiens'],
     handicap: 'Se déplace sur trois pattes',
     specialNeeds: null,
@@ -66,8 +66,8 @@ export const cats = [
   },
   {
     id: 7,
-    nom: 'Oslo',
-    categorieAge: 'adulte',
+    name: 'Oslo',
+    categoryAge: 'adulte',
     compatibilites: ['chiens', 'chats'],
     handicap: null,
     specialNeeds: null,
@@ -75,8 +75,8 @@ export const cats = [
   },
   {
     id: 8,
-    nom: 'Plume',
-    categorieAge: 'chaton',
+    name: 'Plume',
+    categoryAge: 'chaton',
     compatibilites: [],
     handicap: null,
     specialNeeds: null,
@@ -84,8 +84,8 @@ export const cats = [
   },
   {
     id: 9,
-    nom: 'Margot',
-    categorieAge: 'adulte',
+    name: 'Margot',
+    categoryAge: 'adulte',
     compatibilites: ['chiens'],
     handicap: 'Malentendante',
     specialNeeds: null,
@@ -93,8 +93,8 @@ export const cats = [
   },
   {
     id: 10,
-    nom: 'Biscotte',
-    categorieAge: 'chaton',
+    name: 'Biscotte',
+    categoryAge: 'chaton',
     compatibilites: ['enfants', 'chats'],
     handicap: null,
     specialNeeds: null,
@@ -102,8 +102,8 @@ export const cats = [
   },
   {
     id: 11,
-    nom: 'Gaston',
-    categorieAge: 'adulte',
+    name: 'Gaston',
+    categoryAge: 'adulte',
     compatibilites: [],
     handicap: 'Mobilité réduite des pattes arrière',
     specialNeeds: null,
@@ -111,8 +111,8 @@ export const cats = [
   },
   {
     id: 12,
-    nom: 'Olive',
-    categorieAge: 'chaton',
+    name: 'Olive',
+    categoryAge: 'chaton',
     compatibilites: ['enfants', 'chiens', 'chats'],
     handicap: 'Aveugle',
     specialNeeds: null,
